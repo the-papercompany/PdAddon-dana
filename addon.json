@@ -1,0 +1,35 @@
+{
+  "id": "dana",
+  "name": "다나: 서재 메이트",
+  "version": "0.1.0",
+  "api_version": 1,
+  "description": "서재 여백을 함께하는 동반자 다나입니다.",
+  "author": "페이퍼컴퍼니",
+  "license": "MIT",
+  "categories": ["decor", "utility"],
+  "has_settings": true,
+  "icon": "icon.png",
+  "entries": {
+    "overlay": {
+      "icon": "icon.png",
+      "label": "다나 오버레이",
+      "default_position": "bottom-right",
+      "allow_toggle": true,
+      "scopes": ["library", "reader", "detail", "collection"]
+    },
+    "right_rail": {
+      "icon": "icon.png",
+      "label": "다나: 서재 메이트",
+      "tooltip": "다나 상태 / 타이머 / 전용 탭 열기"
+    },
+    "workspace_page": {
+      "icon": "icon.png",
+      "label": "다나",
+      "layout": "canvas",
+      "singleton": true,
+      "launch_mode": "inspector_expand",
+      "toolbar": true,
+      "toolbar_mode": "overlay"
+    }
+  }
+}
